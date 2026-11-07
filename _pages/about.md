@@ -15,6 +15,10 @@ I got my Ph.D. degree at [University of Science and Technology of China (USTC)](
 - **2017.09 - 2018.01**&emsp;Exchange Student in Department of Computer Science, National Tsing Hua University
 
 # 📰 News
+- **[2026.10]** 🎉 Our paper *"ToDoAgent: Capturing Everyday To-Dos for Phone Reminders"* has been accepted by **ACM UbiComp Companion 2026**. Congratulations to Zewei!
+- **[2026.09]** 🎉 I am honored to receive the **2025 ACM China Council Hefei Chapter Doctoral Dissertation Award (ACM中国合肥分会优秀博士学位论文奖)**, presented in September 2026.
+- **[2026.08]** 🎉 I have been awarded the **National Natural Science Foundation of China (NSFC) Youth Science Fund (国家自然科学基金青年科学基金)**.
+- **[2026.06]** 🎉 Our paper *"Free3RDS: Unsupervised Room Detection using WiFi RSSI Data"* has been accepted by **WASA 2026**. Congratulations to Zizhuo!
 - **[2026.01]** 🎉 I have been Selected for the **Shandong Provincial Postdoctoral Innovative Talent Support Program (山东省博新计划)**.
 - **[2025.12]** 🎉 I have been selected for the **Shandong Provincial Innovation Seed Cultivation Program**.
 - **[2025.12]** 🎉 Our paper *"MagPos: Accurate and Robust Device Localization with Seamless Integration in Magnetic Wireless Power Transfer System"* has been accepted by **IEEE INFOCOM 2026 (CCF-A)**. Congratulations to Yixiao!
@@ -37,6 +41,15 @@ I got my Ph.D. degree at [University of Science and Technology of China (USTC)](
 
 # 📚 Publications
 (\* indicates corresponding author; † indicates equal contribution.)
+
+**---2026---**
+- <span style="color: red; font-weight: bold;">[UbiComp'26]</span> **ToDoAgent: Capturing Everyday To-Dos for Phone Reminders**  
+   Zewei Liu, **Kaiwen Guo**\*, Xiangyu Jiang, Xuanyu Zhu, Chao Liu.  
+   *Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing* **(ACM UbiComp Companion 2026)**
+
+- <span style="color: red; font-weight: bold;">[WASA'26]</span> **Free3RDS: Unsupervised Room Detection using WiFi RSSI Data**  
+   Zizhuo Ji, Hui Tang, Chuanzi Zhang, **Kaiwen Guo**, Hao Zhou\*, Qiyue Li, Jie Li, Xiaoyan Wang.  
+   *International Conference on Wireless Algorithms, Systems, and Applications* **(WASA 2026)**
 
 **---2025---**
 - <span style="color: red; font-weight: bold;">[INFOCOM'26]</span> **MagPos: Accurate and Robust Device Localization with Seamless Integration in Magnetic Wireless Power Transfer System**  
@@ -130,6 +143,11 @@ I got my Ph.D. degree at [University of Science and Technology of China (USTC)](
   *@ The 10th International Conference of Big Data Computing and Communications, Dalian, China*
 
 # 👨‍🏫 Teaching Experience
+- **[2026.09 - 2027.01]**&emsp;**Co-Instructor**, Introduction to Computer Science and Technology, with Assoc. Prof. Shengke Wang, OUC
+- **[2026.02 - 2026.07]**&emsp;**Co-Instructor**, Human-Computer Interaction, with Prof. Nannan Xu, OUC
+- **[2026.02 - 2026.07]**&emsp;**Co-Instructor**, Data Structures, with Prof. Chao Liu, OUC
+- **[2025.09 - 2026.01]**&emsp;**Instructor**, Python Programming, OUC
+- **[2025.09 - 2026.01]**&emsp;**Co-Instructor**, Introduction to Computer Science and Technology, with Assoc. Prof. Shengke Wang, OUC
 - **[2023/2023 Fall]**&emsp;**Teaching Assistant**, Science and Society, Instructor: Prof. Xiang-Yang Li, USTC
 - **[2022 Spring]**&emsp;**Teaching Assistant**, Applied Mathematics for Computer Science, Instructor: Prof. Qi Song, USTC
 - **[2021 Fall]**&emsp;**Teaching Assistant**, Combinatorial Mathematics, Instructor: Dengdi Sun, USTC
@@ -141,6 +159,7 @@ I got my Ph.D. degree at [University of Science and Technology of China (USTC)](
   - *IEEE Internet of Things Journal*
 
 # 🏆 Honors and Awards
+- **[2026.09]**&emsp;2025 ACM China Council Hefei Chapter Doctoral Dissertation Award (presented in September 2026)
 - **[2024.10]**&emsp;Jiaolong Second-Class Scholarship, USTC
 - **[2024.06]**&emsp;Outstanding Graduate of Anhui Province
 - **[2024.06]**&emsp;Outstanding Graduate of the University of Science and Technology of China
