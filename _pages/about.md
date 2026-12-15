@@ -15,6 +15,7 @@ I got my Ph.D. degree at [University of Science and Technology of China (USTC)](
 - **2017.09 - 2018.01**&emsp;Exchange Student in Department of Computer Science, National Tsing Hua University
 
 # 📰 News
+- **[2026.12]** 🎉 Our paper *"MindGuard: Decision Inspection for Detecting and Attributing Metadata Poisoning in LLM Agents"* has been accepted to **USENIX Security 2027 (CCF-A)**, subject to artifact availability. Congratulations to Zhiqiang!
 - **[2026.10]** 🎉 Our paper *"ToDoAgent: Capturing Everyday To-Dos for Phone Reminders"* has been accepted by **ACM UbiComp Companion 2026**. Congratulations to Zewei!
 - **[2026.09]** 🎉 I am honored to receive the **2025 ACM China Council Hefei Chapter Doctoral Dissertation Award (ACM中国合肥分会优秀博士学位论文奖)**, presented in September 2026.
 - **[2026.08]** 🎉 I have been awarded the **National Natural Science Foundation of China (NSFC) Youth Science Fund (国家自然科学基金青年科学基金)**.
@@ -43,6 +44,10 @@ I got my Ph.D. degree at [University of Science and Technology of China (USTC)](
 (\* indicates corresponding author; † indicates equal contribution.)
 
 **---2026---**
+- <span style="color: red; font-weight: bold;">[USENIX Security'27]</span> **MindGuard: Decision Inspection for Detecting and Attributing Metadata Poisoning in LLM Agents**  
+   Zhiqiang Wang, Haohua Du, Yichao Gao, Suyuan Liu, **Kaiwen Guo**, Yizhong Liu, Wu Jiang, Zhentan Feng.  
+   *36th USENIX Security Symposium* **(USENIX Security 2027, CCF-A)**
+
 - <span style="color: red; font-weight: bold;">[UbiComp'26]</span> **ToDoAgent: Capturing Everyday To-Dos for Phone Reminders**  
    Zewei Liu, **Kaiwen Guo**\*, Xiangyu Jiang, Xuanyu Zhu, Chao Liu.  
    *Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing* **(ACM UbiComp Companion 2026)**
